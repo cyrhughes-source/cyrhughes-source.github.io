@@ -1,0 +1,259 @@
+{
+  "updatedLabel": "Offers checked December 2026",
+  "categories": [
+    {
+      "title": "Tech & Electronics",
+      "entries": [
+        {
+          "company": "Apple",
+          "offer": "10% off through the Apple Store for Veterans and Military",
+          "how": "Verify with ID.me, then shop the dedicated Veterans and Military store online.",
+          "url": "https://www.apple.com/shop/browse/home/veterans_military"
+        },
+        {
+          "company": "Samsung",
+          "offer": "Up to 30% off phones, TVs, appliances, and more through the Samsung Offer Program",
+          "how": "Verify with ID.me on Samsung's site.",
+          "url": "https://www.samsung.com/us/shop/offer-program/"
+        },
+        {
+          "company": "Microsoft",
+          "offer": "10% off select products at the Microsoft Store",
+          "how": "Verify military status on the Microsoft Store military page.",
+          "url": "https://www.microsoft.com/en-us/store/b/military"
+        },
+        {
+          "company": "Dell",
+          "offer": "Extra savings (up to 10%) on laptops, PCs, and accessories",
+          "how": "Verify with ID.me through Dell's military program.",
+          "url": "https://www.dell.com/en-us/shop/member/lp/heroes"
+        },
+        {
+          "company": "HP",
+          "offer": "Special military pricing on computers and printers",
+          "how": "Verify through HP's military store page.",
+          "url": "https://www.hp.com/us-en/shop/cv/hp-frontline-heroes"
+        }
+      ]
+    },
+    {
+      "title": "Phone & Internet",
+      "entries": [
+        {
+          "company": "AT&T",
+          "offer": "Up to 20% off eligible unlimited wireless plans (10–20% by plan tier)",
+          "how": "Verify at att.com/verification or in a store.",
+          "url": "https://www.att.com/offers/discount-program/military-discount/"
+        },
+        {
+          "company": "Verizon",
+          "offer": "Monthly discount credits on Unlimited plans, plus accessory discounts",
+          "how": "Verify once with ID.me; no annual renewal.",
+          "url": "https://www.verizon.com/military/"
+        },
+        {
+          "company": "T-Mobile",
+          "offer": "Discounted military plans priced below the regular plans",
+          "how": "Verify military status within 45 days of activation.",
+          "url": "https://www.t-mobile.com/cell-phone-plans/military-discount-plans"
+        }
+      ]
+    },
+    {
+      "title": "Home Improvement",
+      "entries": [
+        {
+          "company": "Lowe's",
+          "offer": "10% off eligible purchases, with no yearly savings cap",
+          "how": "Enroll in MyLowe's Rewards and verify with ID.me.",
+          "url": "https://www.lowes.com/military"
+        },
+        {
+          "company": "The Home Depot",
+          "offer": "10% off eligible purchases, up to $400 in savings per calendar year",
+          "how": "Verify once, then use the Home Depot app or your phone number at checkout.",
+          "url": "https://www.homedepot.com/c/military"
+        }
+      ]
+    },
+    {
+      "title": "Clothing & Shoes",
+      "entries": [
+        {
+          "company": "adidas",
+          "offer": "30% off online and in stores; 15% off at outlet stores",
+          "how": "Verify with ID.me.",
+          "url": "https://www.adidas.com/us/discount-programs"
+        },
+        {
+          "company": "Under Armour",
+          "offer": "20% off for military members and veterans",
+          "how": "Verify with ID.me.",
+          "url": "https://help.underarmour.com/s/article/Does-Under-Armour-offer-a-discount-to-Military-or-First-Responders"
+        },
+        {
+          "company": "Nike",
+          "offer": "10% off most items online and in stores",
+          "how": "Verify with SheerID online; show military ID in stores.",
+          "url": "https://www.nike.com/help/a/military-discount"
+        },
+        {
+          "company": "lululemon",
+          "offer": "15% off for military members and veterans",
+          "how": "Verify military status through lululemon's program page.",
+          "url": "https://shop.lululemon.com/story/military-first-responder"
+        },
+        {
+          "company": "Columbia Sportswear",
+          "offer": "10% off eligible online purchases",
+          "how": "Verify with ID.me.",
+          "url": "https://www.columbia.com/t/discount-programs/"
+        },
+        {
+          "company": "Kohl's",
+          "offer": "15% off in stores on Mondays (Military Mondays)",
+          "how": "Show a military ID at checkout.",
+          "url": "https://corporate.kohls.com/news/kohls-launches-military-mondays-a-new-15-off-discount-every-week"
+        }
+      ]
+    },
+    {
+      "title": "Hotels & Travel",
+      "entries": [
+        {
+          "company": "Major hotel chains",
+          "offer": "Hilton, Marriott, IHG, Wyndham, Best Western, and Choice Hotels offer military rates at many properties",
+          "how": "Book the military or government rate and bring ID to check-in. Rates and eligibility vary by property.",
+          "url": "https://www.hilton.com/en/p/government-military-rates/"
+        },
+        {
+          "company": "Amtrak",
+          "offer": "Discounted fares for military members and veterans on many routes",
+          "how": "Choose the military fare when booking and carry ID when you travel.",
+          "url": "https://www.amtrak.com/military-discounts"
+        }
+      ]
+    },
+    {
+      "title": "Airlines",
+      "entries": [
+        {
+          "company": "United Airlines",
+          "offer": "5% off most fares through WeSalute+ (formerly Veterans Advantage)",
+          "how": "WeSalute+ is a paid membership (about $60 a year). Enter your WeSalute+ travel discount code in the Offer Code box on united.com.",
+          "url": "https://www.united.com/ual/en/us/fly/deals/veterans.html"
+        },
+        {
+          "company": "JetBlue",
+          "offer": "5% off fares through WeSalute+, plus 2 free checked bags for members",
+          "how": "Book through WeSalute+ or call 1-800-JETBLUE with your member ID ready.",
+          "url": "https://www.jetblue.com/flying-with-us/military-customers"
+        },
+        {
+          "company": "Alaska Airlines",
+          "offer": "5% off through WeSalute+; military fares in some markets",
+          "how": "Redeem through your WeSalute+ account, or call 1-800-252-7522 for military fares.",
+          "url": "https://www.alaskaair.com/content/about-us/social-responsibility/salute-to-service"
+        },
+        {
+          "company": "Hawaiian Airlines",
+          "offer": "5% off mainland-to-Hawaii flights and Honolulu international flights through WeSalute+",
+          "how": "Book through WeSalute+."
+        },
+        {
+          "company": "American Airlines",
+          "offer": "10% off the land portion of American Airlines Vacations packages through WeSalute+",
+          "how": "Book the vacation package through WeSalute+. American has no standing veteran fare discount.",
+          "url": "https://www.aa.com/web/i18n/customer-service/programs-products/military-benefits.html"
+        },
+        {
+          "company": "Allegiant Air",
+          "offer": "Up to 2 free checked bags for veterans, with oversize and overweight fees waived",
+          "how": "Show a veteran ID at the airport ticket counter.",
+          "url": "https://www.allegiantair.com/military-discount"
+        },
+        {
+          "company": "American Forces Travel",
+          "offer": "Discounted flights, hotels, and rental cars for all honorably discharged veterans, with no booking fees",
+          "how": "Verify eligibility and book at americanforcestravel.com.",
+          "url": "https://www.americanforcestravel.com/"
+        },
+        {
+          "company": "Space-A Flights",
+          "offer": "Veterans rated permanent and total can fly space-available on military aircraft inside the U.S. and to Alaska, Hawaii, Puerto Rico, and U.S. territories",
+          "how": "Sign up at a military air terminal with your DD-214 and VA letter. Seats are never guaranteed, so keep your plans flexible.",
+          "url": "https://www.amc.af.mil/AMC-Travel-Site/AMC-Space-Available-Travel-Page/"
+        }
+      ]
+    },
+    {
+      "title": "Restaurants",
+      "entries": [
+        {
+          "company": "Outback Steakhouse",
+          "offer": "10% off with the Heroes Discount",
+          "how": "Show a military ID or verify with ID.me.",
+          "url": "https://www.outback.com/offers/military-mates"
+        },
+        {
+          "company": "Applebee's",
+          "offer": "Discounts vary by location; many locations offer a free meal on Veterans Day",
+          "how": "Ask your local restaurant and bring a military ID.",
+          "url": "https://www.applebees.com/en/veterans-day-free-meals"
+        }
+      ]
+    },
+    {
+      "title": "Entertainment & Theme Parks",
+      "entries": [
+        {
+          "company": "Walt Disney World & Disneyland",
+          "offer": "Military Salute tickets and resort hotel rates",
+          "how": "Mainly for active duty, retirees, and certain disabled veterans — check the current Salute rules before you plan.",
+          "url": "https://disneyworld.disney.go.com/special-offers/military-multi-day-tickets-2026/"
+        },
+        {
+          "company": "SeaWorld & Busch Gardens",
+          "offer": "Waves of Honor ticket discounts for veterans",
+          "how": "Verify online through the Waves of Honor page before you buy.",
+          "url": "https://seaworld.com/san-diego/tickets/military-discount-veteran/"
+        },
+        {
+          "company": "Universal Orlando & Hollywood",
+          "offer": "Military ticket packages and vacation packages",
+          "how": "Mainly for active duty and retirees — buy through a base ticket office or Universal's military page.",
+          "url": "https://www.universalorlando.com/web/en/us/tickets-packages/military-deals-specials"
+        },
+        {
+          "company": "Paramount+",
+          "offer": "50% off any plan for military members",
+          "how": "Verify with SheerID when you sign up."
+        }
+      ]
+    },
+    {
+      "title": "Cars",
+      "entries": [
+        {
+          "company": "Ford",
+          "offer": "Military Appreciation cash offers on select new vehicles",
+          "how": "Verify with ID.me; offers change by model and time of year.",
+          "url": "https://www.ford.com/support/how-tos/owner-resources/sales-support/military-and-first-responders-appreciation-discount"
+        },
+        {
+          "company": "General Motors (Chevy, GMC, Buick, Cadillac)",
+          "offer": "Special military pricing on select new vehicles",
+          "how": "Verify through GM's military discount page; offers vary by model.",
+          "url": "https://gmmilitaryappreciation.com"
+        }
+      ]
+    }
+  ],
+  "highlights": [
+    "Paramount+",
+    "United Airlines",
+    "Lowe's",
+    "adidas",
+    "Apple"
+  ]
+}
